@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"> <!--icon library-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
     <header>
@@ -22,5 +25,89 @@
             </ul>
         </nav>
     </header>
+
+    <main>
+        <section class="projects-section">
+            <h1>Projects</h1>
+            <!-- Filters-->
+            <div class="project-filters">
+                <button class="filter-button active" data-filter="all">All</button>
+                <button class="filter-button" data-filter="web">Website Application</button>
+                <button class="filter-button" data-filter="personal research">Research Projects</button>
+
+                <div class="project-grid">
+                    <!--MonkeyFinance-->
+                    <article class="project-card" data-category="web">
+                        <video controls preload="metadata" poster="images/monkeyfinance.jpg">
+                            <source src="media/monkeyfinance.mp4" type="video/mp4">
+                            Your browser does not support video play.
+                        </video>
+                        <div class="project-info">
+                            <!--MonkeyFinance card info-->
+                            <h2>
+                                <a href="https://monkeyfinance.app/" target="_blank">
+                                    MonkeyFinance
+                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </a>
+                            </h2>
+                            <p class="project-category">Website Application</p>
+                            <p>A financial analytic website for cash transaction and financial planning.</p>
+                        </div>
+                    </article>
+
+                    <!--Hermesruns-->
+                    <article class="project-card" data-category="web">
+                        <img src="images/hermesruns.png" srcset="images/hermesrun2x.png 2x" alt="Hermesruns Website" width="400" height="250">
+                        <div class="project-info">
+                            <!--Hermesruns card info-->
+                            <h2>
+                                <a href="https://hermesruns.com/" target="_blank">
+                                    Hermesruns
+                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </a>
+                            </h2>
+                            <p class="project-category">Website Application</p>
+                            <p>A running analysis website</p>
+                        </div>
+                    </article>
+
+                    <!--NLP Research-->
+                    <article class="project-card" data-category="personal research">
+                        <img src="images/rgcal-architecture.png" srcset="images/rgcal2x.png 2x" alt="RGCAL architecture" width="400" height="250">
+                        <div class="project-info">
+                            <!--NLP Research card info-->
+                            <h2>
+                                <a href="https://github.com/JunWeiLi233/CS-Acronym-NLP" target="_blank">
+                                    RGCAL
+                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </a>
+                            </h2>
+                            <p class="project-category">Personal Research</p>
+                            <p>An NLP system for abbreviation extraction</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Junwei Li</p>
+
+        <div class="footer-links">
+            <a href="https://github.com/JunWeiLi233" target="_blank" aria-label="GitHub">
+                <i class="devicon-github-original" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://linkedin.com/in/junweili233" target="_blank" aria-label="LinkedIn">
+                <i class="devicon-linkedin-plain colored" aria-hidden="true"></i>
+            </a>
+
+            <a href="mailto:mcpejunwei@gmail.com" aria-label="Email">
+                <img src="images/gmail.svg" alt="Junwei gmail mcpejunwei@gmail.com" width="24" height="24">
+            </a>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
 </body>
 </html>

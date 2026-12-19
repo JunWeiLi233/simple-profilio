@@ -92,3 +92,271 @@ header{
 }
 /* ------------NAVBAR------------------------------------------------*/
 /* ---------HEADER--------------------------------*/
+
+/* -------- INTRODUCTION -------- */
+
+.introduction{
+    display:grid;
+    grid-template-columns:1.5fr 1fr;
+    align-items:center;
+    gap:60px;
+    max-width:1200px;
+    margin:0 auto;
+    padding: 60px 24px 40px;
+}
+
+.intro-label{
+    font-size:18px;
+    color:#777777;
+    /* letter-spacing: 1px; */
+    margin:0 0 8px;
+}
+
+.intro-text h1{
+    margin:0;
+    font-size:48px;
+    line-height: 1.2;
+}
+
+.intro-text h2{
+    margin: 4px 0 0;
+    font-size: 28px;
+    font-weight:normal;
+    color:#555555;
+}
+
+.intro-avatar img{
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 16px;
+    margin: 0 auto;
+}
+
+.intro-description{
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555555;
+    margin: 20px 0;
+}
+/* -------- INTRODUCTION -------- */
+
+/* -------- TECH STACK -------- */
+.tech-stack{
+    max-width: 1200px;
+    margin:0 auto;
+    padding: 32px 24px 60px;
+    border-top: 1px solid #dddddd;
+}
+
+.tech-stack h2{
+    font-size:32px;
+    margin:0 0 8px;
+}
+
+.tech-stack p{
+    font-size: 15px;
+    color: #666666;
+    margin: 0 0 32px;
+}
+
+.tech-grid{
+    display:grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+}
+
+.tech-category h3{
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #666666;
+    margin: 0 0 16px;
+}
+
+.tech-grid{
+    display: grid;
+    grid-template-columns: repeats(3, minmax(0, 1fr));
+    gap:32px;
+}
+
+.tech-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tech-list span{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #f7f7f7;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+.tech-list i{
+    font-size: 20px;
+}
+
+.tech-list span:hover{
+    background: #e5e5e5;
+}
+/* -------- TECH STACK -------- */
+
+/* -------- PROJECTS -------- */
+.projects-section{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+.projects-section h1{
+    font-size:42px;
+    margin:0 0 24px;
+}
+
+.projects-description{
+    color: #666666;
+    font-size: 16px;
+    margin-bottom: 32px;
+}
+
+/* project filters*/
+.project-filters{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:24px;
+}
+
+.filter-button{
+    background-color:#f7f7f7;
+    border:1px solid #dddddd;
+    border-radius:12px;
+    padding:10px 18px;
+    font-size:14px;
+    cursor:pointer;
+}
+
+.filter-button:hover{
+    background-color:#eeeeee;
+}
+
+.filter-button.active{
+    background-color:#222222;
+    color:white;
+}
+
+/* project cards*/
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    gap:24px;
+}
+
+.project-card{
+    border:1px solid #dddddd;
+    border-radius: 16px;
+    overflow:hidden;
+    background-color:white;
+}
+
+.project-card img, .project-card video{
+    display:block;
+    width:100%;
+    height:auto;
+    aspect-ratio: 16/10;
+    object-fit:cover;
+    background-color:#f7f7f7;
+}
+
+.project-info{
+    padding:20px;
+}
+
+.project-info h2{
+    font-size:22px;
+    margin:0 0 8px;
+}
+
+.project-info h2 a::after{
+    font-size:16px;
+    color:#777777;
+}
+
+.project-info p{
+    font-size:15px;
+    line-height:1.6;
+    margin:12px 0;
+}
+
+.project-category{
+    color:#777777;
+}
+
+.project-info h2 i{
+    font-size: 14px;
+    color: #777777;
+    margin-left: 6px;
+}
+
+.project-info h2 a{
+    text-decoration: none;
+    color:#171717;
+}
+
+.project-info h2 a:hover{
+    text-decoration:underline;
+    color:#555555;
+}
+/* -------- PROJECTS -------- */
+
+/* -------- Footer -------- */
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+}
+
+.footer p{
+    margin:0;
+    font-size: 14px;
+    color: #666666;
+}
+.footer-links{
+    display:flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer-links a{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #333333;
+}
+
+.footer-links i{
+    font-size: 22px;
+}
+
+.footer-links img{
+    display: block;
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.footer-links a:hover{
+    background-color: #dddddd;
+}
+/* -------- Footer -------- */

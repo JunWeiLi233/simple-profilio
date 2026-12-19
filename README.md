@@ -31,6 +31,6 @@ portfolio/
 
 ## Author
 
-Junwei Li
-Computer Science, New York University
+Junwei Li<br>
+Computer Science, New York University<br>
 Fall 2026
