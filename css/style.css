@@ -316,6 +316,50 @@ header{
 }
 /* -------- PROJECTS -------- */
 
+/* -------- ABOUT ME -------- */
+.about-section{
+    max-width:1200px;
+    margin:0 auto;
+    padding:60px 24px;
+}
+.about-section h1{
+    font-size:40px;
+    margin:0 0 32px;
+}
+
+/* education and experience */
+.about-block{
+    border-top:1px solid #dddddd;
+    padding:24px 0;
+}
+
+.about-block h2{
+    font-size:26px;
+    margin:0 0 20px;
+}
+
+.experience-item{
+    background-color:#f7f7f7;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:16px;
+}
+
+.experience-item h3{
+    font-size:20px;
+    margin: 0 0 8px;
+}
+
+.experience-item p{
+    margin: 4px 0;
+}
+
+.experience-item .date{
+    font-size:14px;
+    color:#777777;
+}
+/* -------- ABOUT ME -------- */
+
 /* -------- Footer -------- */
 .footer{
     display: flex;
