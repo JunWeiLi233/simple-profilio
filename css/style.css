@@ -1,3 +1,20 @@
+/* -------- FONT -------- */
+@font-face{
+    font-family:"Tinos";
+    src:url("../fonts/tinos-latin-400-normal.woff2") format("woff2");
+    font-style:normal;
+    font-weight:400;
+    font-display:swap;
+}
+
+@font-face{
+    font-family:"Tinos";
+    src:url("../fonts/tinos-latin-700-normal.woff2") format("woff2");
+    font-style:normal;
+    font-weight:700;
+    font-display:swap;
+}
+
 /* remove empty space on the top*/
 /* ---------HEADER----------------------------------------------------------------*/
 *{
@@ -7,6 +24,10 @@ html, body{
     margin:0;
     padding:0;
     overscroll-behavior-y:none; /* so when user scroll up, there's no empty space*/
+}
+
+body{
+    font-family:"Tinos", Times, "Times New Roman", serif;
 }
 
 /* make top bar sticky while moving down*/
@@ -81,7 +102,7 @@ header{
 }
 
 .navbar a:active{
-    color:#777777;
+    color:#616161;
 }
 
 .contact{
@@ -107,7 +128,7 @@ header{
 
 .intro-label{
     font-size:18px;
-    color:#777777;
+    color:#767676;
     /* letter-spacing: 1px; */
     margin:0 0 8px;
 }
@@ -174,12 +195,6 @@ header{
     letter-spacing: 1px;
     color: #666666;
     margin: 0 0 16px;
-}
-
-.tech-grid{
-    display: grid;
-    grid-template-columns: repeats(3, minmax(0, 1fr));
-    gap:32px;
 }
 
 .tech-list{
@@ -296,7 +311,7 @@ header{
 }
 
 .project-category{
-    color:#777777;
+    color:#767676;
 }
 
 .project-info h2 i{
@@ -318,11 +333,15 @@ header{
 
 /* -------- ABOUT ME -------- */
 .about-section{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    column-gap:24px;
     max-width:1200px;
     margin:0 auto;
     padding:60px 24px;
 }
 .about-section h1{
+    grid-column:1 / -1;
     font-size:40px;
     margin:0 0 32px;
 }
@@ -345,18 +364,30 @@ header{
     margin-bottom:16px;
 }
 
+.education-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:16px;
+}
+
+.education-logo{
+    flex-shrink:0;
+}
+
 .experience-item h3{
     font-size:20px;
     margin: 0 0 8px;
 }
 
 .experience-item p{
+    font-size:1rem;
     margin: 4px 0;
 }
 
 .experience-item .date{
     font-size:14px;
-    color:#777777;
+    color:#717171;
 }
 /* -------- ABOUT ME -------- */
 
@@ -404,3 +435,60 @@ header{
     background-color: #dddddd;
 }
 /* -------- Footer -------- */
+
+/* -------- MOBILE LAYOUT -------- */
+@media (max-width: 720px){
+    .navbar{
+        grid-template-columns:1fr;
+        justify-items:center;
+        gap:8px;
+        padding:8px 16px;
+    }
+
+    .nav-links{
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:8px;
+    }
+
+    .nav-links a{
+        padding:10px 12px;
+    }
+
+    /* stack the intro, tech groups, and project cards */
+    .introduction, .tech-grid, .project-grid{
+        grid-template-columns:1fr;
+        gap:24px;
+    }
+
+    .about-section{
+        grid-template-columns:1fr;
+    }
+
+    .introduction, .tech-stack, .projects-section, .about-section{
+        padding:32px 16px;
+    }
+
+    .intro-text h1, .projects-section h1{
+        font-size:36px;
+    }
+
+    .intro-text h2{
+        font-size:22px;
+    }
+
+    .intro-avatar img{
+        max-width:260px;
+    }
+
+    .project-grid{
+        width:100%;
+    }
+
+    .footer{
+        flex-direction:column;
+        gap:8px;
+        padding:16px;
+    }
+}
+/* -------- MOBILE LAYOUT -------- */
